@@ -1,92 +1,139 @@
+\<div align="center">
+
 # Hi, I'm Akansha Gupta 👋
 
-🎓 3rd year Computer Science Engineering Student at IIIT Kalyani
-💻 Backend Developer (Python)  
-🚀 Passionate about building scalable backend systems and real-world applications
+### Computer Science Engineering Student | Backend & Full-Stack Developer | AI Enthusiast
 
-I enjoy designing APIs, working with databases, and building systems that solve real problems.
+Building practical software solutions with Python, AI, and modern web technologies.
 
----
+\<br>
 
-## 🚀 Tech Stack
 
-**Languages**
-- Python
-- C++
-- Java
+\
 
-**Backend**
-- FastAPI
-- REST APIs
-- Flask
-- Node.js
 
-**Frontend**
-- Javascript
-- HTML
-- CSS
-- TailwindCSS
-
-**Database**
-- PostgreSQL
-- MongoDB
-
-**Tools**
-- Git
-- GitHub
-- Linux
-- VS Code
-
-**Concepts**
-- Data Structures & Algorithms
-- Backend Architecture
-- OOPs
-- Computer organisation and architecture
+\</div>
 
 ---
 
-## 📌 Featured Projects
+## 👩‍💻 About Me
 
-
-### 🏠 GharPayy CRM System
-A centralized CRM platform for managing leads, tracking pipeline stages, and scheduling property visits.
-
-**Tech:** FastAPI, PostgreSQL  
-**Focus:** Backend architecture, database design
+- 🎓 B.Tech Computer Science Engineering student at IIIT Kalyani.
+- 💻 Interested in backend development, full-stack engineering, and AI-powered applications.
+- 🛠️ Enjoy building APIs, working with databases, and integrating machine learning models into real-world applications.
+- 🧠 Practicing Data Structures and Algorithms using C++.
+- 🌱 Currently exploring system design, backend architecture, and AI application development.
+- 🎯 Open to software engineering and backend development internship opportunities.
 
 ---
-### 🌍 DisasterShield – Alert Response & Resource Management System
-AI-enabled flood risk prediction and emergency alert platform for disaster response.
 
-• Built a flood risk prediction system using **Flask, PostgreSQL, and an LSTM model** to classify zones into **Low / Medium / High risk**.  
-• Integrated an **LSTM-based ML model** with PostgreSQL to analyze historical weather data and predict flood risk across regions.  
-• Implemented **citizen response tracking** (SAFE / HELP / No Reply) with analytics endpoints to support emergency response prioritization.  
-• Scheduled **automated background risk evaluation jobs using APScheduler** for periodic ML predictions.  
+## 🛠️ Tech Stack
 
-**Tech:** Python, Flask, PostgreSQL, LSTM, APScheduler, Twilio API, OpenWeather API
+\<div align="center">
+
+### Languages
+
+
+
+\
+
+
+### Backend & Databases
+
+
+
+\
+
+
+### Frontend & Tools
+
+
+
+
+\
+
+
+\</div>
+
+---
+
+## 🚀 Featured Projects
+
+### 🌊 DisasterShield — Alert Response & Resource Management System
+
+An AI-enabled flood risk prediction and emergency response platform designed to support disaster management.
+
+- Developed an LSTM-based flood risk prediction system using historical weather data.
+- Integrated PostgreSQL to manage weather data and zone-level risk classifications: Low, Medium, and High.
+- Implemented citizen response tracking with SAFE, HELP, and No Reply statuses.
+- Built analytics endpoints to support emergency response prioritization.
+- Automated periodic risk evaluation using APScheduler.
+- Integrated Twilio for alerts and OpenWeather API for weather data.
+
+**Tech Stack:** Python, Flask, PostgreSQL, LSTM, APScheduler, Twilio API, OpenWeather API
+
+
+
+---
+
+### 🧠 MindBloom — Mental Wellness Application
+
+A mental wellness application focused on mood tracking, personal well-being, and supportive user experiences.
+
+- Developing a modular React application with separate pages for mood tracking, chat, and user profiles.
+- Organizing reusable components and custom hooks for maintainable frontend development.
+- Exploring backend integration for user data and wellness-related features.
+
+**Tech Stack:** React, JavaScript, Python, REST APIs
+
+
+
+---
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=akansha-g172&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=akansha-g172\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=akansha-g172&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=akansha-g172\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🔥 Contribution Streak
+
+\<div align="center">
+
+\<img src="[https://streak-stats.demolab.com?user=akansha-g172&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=akansha-g172\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
 
 ---
 
 ## 🌱 Currently Learning
 
-- Advanced Backend Development
-- Exploring AI-ML
+- Backend architecture and scalable API development
+- System design and software engineering fundamentals
+- AI and machine learning integration
+- Full-stack application development
 
 ---
 
-## 🤝 Open To
+## 🤝 Let's Connect
 
-- Backend/Full Stack Development internships
-- Python backend roles
-- Early-stage startup opportunities
+I'm always interested in collaborating on meaningful projects, exploring new technologies, and connecting with fellow developers.
 
----
+\<div align="center">
 
-## 📫 Connect With Me
+\
 
-- LinkedIn: www.linkedin.com/in/akansha-gupta-b16972324
-- Email: akansha6500@gmail.com
 
----
+\</div>
 
-⭐ If you find my projects interesting, feel free to explore my repositories!
+\<div align="center">
+
+### 💡 "Building, learning, and improving one commit at a time."
+
+\</div>
